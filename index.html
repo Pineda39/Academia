@@ -1,0 +1,1072 @@
+<head>
+    <meta charSet="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossOrigin="anonymous"
+    />
+    <link
+      id="google-fonts-link"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/8e98006f77.js"
+      crossOrigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>:root { --accent-color: #00E676; --accent2-color: #FF5722; --accent3-color: #FFC107; --accent4-color: #E91E63; --primary-color: #1E88E5; --dark-text-color: #212121; --gray-text-color: #757575; --button-padding-x: 15px; --button-padding-y: 10px; --font-family-body: Roboto; --light-text-color: #FFFFFF; --dark-border-color: #424242; --light-border-color: #E0E0E0; --font-family-heading: Montserrat; --button-rounded-radius: 5px; --dark-background-color: #0D47A1; --light-background-color: #BBDEFB; --medium-background-color: #90CAF9; --primary-button-text-color: #FFFFFF; --secondary-button-bg-color: #E0E0E0; --secondary-button-text-color: #000000; --primary-button-hover-bg-color: #1565C0; --primary-button-hover-text-color: #FFFFFF; --secondary-button-hover-bg-color: #BDBDBD; --secondary-button-hover-text-color: #000000; }</style>
+    <style>
+
+.hovered-element {
+  outline: #3871E0 dashed 2px;
+}
+
+.clicked-element {
+  outline: #3871E0 solid 2px;
+}
+
+.clicked-code-section {
+  border: #3B82F6 solid 2px;
+}
+</style>
+    
+    <title>MasterProf - Clases Particulares Online a Tu Medida</title>
+<meta name="description" content="Descubre MasterProf: la plataforma para clases particulares online personalizadas. Profesores cualificados, aprendizaje garantizado. ¡Mejora tus conocimientos hoy!">
+<meta name="language" content="es">
+<meta property="og:title" content="MasterProf - Clases Particulares Online a Tu Medida">
+<meta property="og:description" content="Descubre MasterProf: la plataforma para clases particulares online personalizadas. Profesores cualificados, aprendizaje garantizado. ¡Mejora tus conocimientos hoy!">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MasterProf - Clases Particulares Online a Tu Medida">
+<meta name="twitter:description" content="Descubre MasterProf: la plataforma para clases particulares online personalizadas. Profesores cualificados, aprendizaje garantizado. ¡Mejora tus conocimientos hoy!">
+  </head><body class="h-full bg-white">
+    <div class="frame-root">
+      <div class="frame-content">
+        <div class="[font-family:var(--font-family-body)]"><div><header id="global-header" class="code-section bg-white shadow-md sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="flex-shrink-0">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/e41be2b0-c30c-4554-be75-0001f8132e00/publicContain" alt="MasterProf Logo" class="h-28 py-2" data-logo="">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <div class="relative group">
+          <button class="flex items-center space-x-1 text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">
+            <span>Asignaturas</span>
+            <i class="fas fa-chevron-down text-xs"></i>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-64 bg-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-3">
+            <a href="/asignaturas?materia=matematicas" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-calculator text-[var(--primary-color)] mr-2"></i>Matemáticas
+            </a>
+            <a href="/asignaturas?materia=ingles" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-language text-[var(--primary-color)] mr-2"></i>Inglés
+            </a>
+            <a href="/asignaturas?materia=fisica" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-atom text-[var(--primary-color)] mr-2"></i>Física
+            </a>
+            <a href="/asignaturas?materia=quimica" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-flask text-[var(--primary-color)] mr-2"></i>Química
+            </a>
+            <a href="/asignaturas?materia=programacion" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-code text-[var(--primary-color)] mr-2"></i>Programación
+            </a>
+            <a href="/asignaturas?materia=lengua" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-book text-[var(--primary-color)] mr-2"></i>Lengua
+            </a>
+            <a href="/asignaturas?materia=dibujo-tecnico" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-drafting-compass text-[var(--primary-color)] mr-2"></i>Dibujo Técnico
+            </a>
+            <a href="/asignaturas" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors font-semibold text-[var(--primary-color)]">
+              <i class="fas fa-th text-[var(--primary-color)] mr-2"></i>Más
+              Asignaturas
+            </a>
+          </div>
+        </div>
+        <a href="/precios" class="text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">Precios</a>
+        <a href="/ser-profesor" class="text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">Ser Profesor</a>
+        <div class="relative group">
+          <button class="flex items-center space-x-1 text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">
+            <span>Nosotros</span>
+            <i class="fas fa-chevron-down text-xs"></i>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-64 bg-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-3">
+            <a href="/nosotros#que-es" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-info-circle text-[var(--primary-color)] mr-2"></i>¿Qué es MasterProf?
+            </a>
+            <a href="/nosotros#equipo" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-users text-[var(--primary-color)] mr-2"></i>Equipo
+            </a>
+            <a href="/nosotros#historia" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-history text-[var(--primary-color)] mr-2"></i>Nuestra Historia
+            </a>
+            <a href="/nosotros#mision" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-bullseye text-[var(--primary-color)] mr-2"></i>Nuestra Misión
+            </a>
+            <a href="/nosotros#colaborar" class="block px-4 py-2 hover:bg-[var(--light-background-color)] transition-colors">
+              <i class="fas fa-handshake text-[var(--primary-color)] mr-2"></i>Colaborar
+            </a>
+          </div>
+        </div>
+        <a href="/blog" class="text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">Blog</a>
+        <a href="/recursos" class="text-[var(--dark-text-color)] hover:text-[var(--primary-color)] transition-colors font-medium">Recursos</a>
+      </nav>
+
+      <!-- CTA Button Desktop -->
+      <a href="/contacto" class="hidden lg:block bg-[var(--primary-color)] text-[var(--primary-button-text-color)] px-6 py-3 rounded-[var(--button-rounded-radius)] hover:bg-[var(--primary-button-hover-bg-color)] transition-all duration-300 font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+        Solicita tu Primera Clase
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button data-landingsite-mobile-menu-toggle="" class="lg:hidden text-[var(--dark-text-color)] text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav data-landingsite-mobile-menu="" class="hidden lg:hidden pb-4">
+      <div class="flex flex-col space-y-3 mt-4">
+        <div class="border-t border-[var(--light-border-color)] pt-3">
+          <div class="font-semibold text-[var(--gray-text-color)] text-sm mb-2 px-2">
+            Asignaturas
+          </div>
+          <a href="/asignaturas?materia=matematicas" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-calculator text-[var(--primary-color)] mr-2"></i>Matemáticas
+          </a>
+          <a href="/asignaturas?materia=ingles" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-language text-[var(--primary-color)] mr-2"></i>Inglés
+          </a>
+          <a href="/asignaturas?materia=fisica" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-atom text-[var(--primary-color)] mr-2"></i>Física
+          </a>
+          <a href="/asignaturas?materia=quimica" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-flask text-[var(--primary-color)] mr-2"></i>Química
+          </a>
+          <a href="/asignaturas?materia=programacion" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-code text-[var(--primary-color)] mr-2"></i>Programación
+          </a>
+          <a href="/asignaturas?materia=lengua" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-book text-[var(--primary-color)] mr-2"></i>Lengua
+          </a>
+          <a href="/asignaturas?materia=dibujo-tecnico" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-drafting-compass text-[var(--primary-color)] mr-2"></i>Dibujo Técnico
+          </a>
+          <a href="/asignaturas" class="block px-4 py-2 text-[var(--primary-color)] hover:bg-[var(--light-background-color)] rounded font-semibold">
+            <i class="fas fa-th text-[var(--primary-color)] mr-2"></i>Más
+            Asignaturas
+          </a>
+        </div>
+        <a href="/precios" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">Precios</a>
+        <a href="/ser-profesor" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">Ser Profesor</a>
+        <div class="border-t border-[var(--light-border-color)] pt-3">
+          <div class="font-semibold text-[var(--gray-text-color)] text-sm mb-2 px-2">
+            Nosotros
+          </div>
+          <a href="/nosotros#que-es" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-info-circle text-[var(--primary-color)] mr-2"></i>¿Qué es MasterProf?
+          </a>
+          <a href="/nosotros#equipo" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-users text-[var(--primary-color)] mr-2"></i>Equipo
+          </a>
+          <a href="/nosotros#historia" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-history text-[var(--primary-color)] mr-2"></i>Nuestra Historia
+          </a>
+          <a href="/nosotros#mision" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-bullseye text-[var(--primary-color)] mr-2"></i>Nuestra Misión
+          </a>
+          <a href="/nosotros#colaborar" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">
+            <i class="fas fa-handshake text-[var(--primary-color)] mr-2"></i>Colaborar
+          </a>
+        </div>
+        <a href="/blog" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">Blog</a>
+        <a href="/recursos" class="block px-4 py-2 text-[var(--dark-text-color)] hover:bg-[var(--light-background-color)] rounded">Recursos</a>
+        <a href="/contacto" class="block bg-[var(--primary-color)] text-[var(--primary-button-text-color)] px-6 py-3 rounded-[var(--button-rounded-radius)] text-center font-semibold mt-2">
+          Solicita tu Primera Clase
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+</div><div><section class="code-section relative bg-gradient-to-br from-[var(--dark-background-color)] to-[var(--primary-color)] py-20 lg:py-32 overflow-hidden" id="s6ipbyl">
+  <!-- Floating Background Elements -->
+  <div class="absolute top-10 right-10 w-64 h-64 bg-[var(--accent-color)] rounded-full opacity-10 blur-3xl animate-pulse"></div>
+  <div class="absolute bottom-20 left-10 w-96 h-96 bg-[var(--accent3-color)] rounded-full opacity-10 blur-3xl"></div>
+
+  <div class="container mx-auto px-4">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Content Side -->
+      <div class="text-white z-10">
+        <div class="inline-block bg-white bg-opacity-20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-6">
+          <i class="fas fa-star text-[var(--accent3-color)] mr-2"></i>Profesores
+          Cualificados Online
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold font-[var(--font-family-heading)] mb-6 leading-tight">
+          Clases Particulares Online
+          <span class="text-[var(--accent-color)]">Personalizadas</span>
+        </h1>
+
+        <p class="text-lg sm:text-xl text-white text-opacity-90 mb-8 leading-relaxed">
+          ¡Infórmate sin compromiso y contacta gratis con un profesor
+          particular! Encuentra el profesor perfecto para ti.
+        </p>
+
+        <!-- Search Bar -->
+        <div class="bg-white rounded-xl shadow-2xl p-3 mb-6">
+          <form class="flex flex-col sm:flex-row gap-3">
+            <div class="flex-1 relative">
+              <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-[var(--gray-text-color)]"></i>
+              <input type="text" placeholder="¿Qué quieres estudiar? (Ej: Matemáticas, Inglés...)" class="w-full pl-12 pr-4 py-4 border border-[var(--light-border-color)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] text-[var(--dark-text-color)]">
+            </div>
+            <a href="/contacto" class="bg-[var(--primary-color)] hover:bg-[var(--primary-button-hover-bg-color)] text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl text-center whitespace-nowrap">
+              Buscar Profesor
+            </a>
+          </form>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm">
+          <div class="flex items-center">
+            <i class="fas fa-check-circle text-[var(--accent-color)] mr-2 text-lg"></i>
+            <span>Sin compromiso</span>
+          </div>
+          <div class="flex items-center">
+            <i class="fas fa-check-circle text-[var(--accent-color)] mr-2 text-lg"></i>
+            <span>Sin permanencia</span>
+          </div>
+          <div class="flex items-center">
+            <i class="fas fa-check-circle text-[var(--accent-color)] mr-2 text-lg"></i>
+            <span>Primera clase gratis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image Side -->
+      <div class="relative z-10">
+        <div class="relative">
+          <div class="absolute -top-6 -right-6 w-72 h-72 bg-[var(--accent-color)] rounded-full opacity-20 blur-2xl"></div>
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/344a75be-deb2-4926-7da8-14ff8ef85200/public" alt="Female University Student Engaged In Online Learning At College Library" data-media="{&quot;id&quot;:&quot;2221089935&quot;,&quot;src&quot;:&quot;iStock&quot;,&quot;type&quot;:&quot;image&quot;}" class="rounded-2xl shadow-2xl relative z-10 w-full transform hover:scale-105 transition-transform duration-500">
+
+          <!-- Floating Stats Cards -->
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-4 transform hover:scale-110 transition-transform">
+            <div class="flex items-center gap-3">
+              <div class="bg-[var(--accent-color)] bg-opacity-20 p-3 rounded-lg">
+                <i class="fas fa-user-graduate text-[var(--primary-color)] text-2xl"></i>
+              </div>
+              <div>
+                <div class="text-2xl font-bold text-[var(--dark-text-color)]">
+                  5.000+
+                </div>
+                <div class="text-xs text-[var(--gray-text-color)]">
+                  Alumnos Satisfechos
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -top-6 -left-6 bg-white rounded-xl shadow-xl p-4 transform hover:scale-110 transition-transform">
+            <div class="flex items-center gap-3">
+              <div class="bg-[var(--accent3-color)] bg-opacity-20 p-3 rounded-lg">
+                <i class="fas fa-chalkboard-teacher text-[var(--accent2-color)] text-2xl"></i>
+              </div>
+              <div>
+                <div class="text-2xl font-bold text-[var(--dark-text-color)]">
+                  500+
+                </div>
+                <div class="text-xs text-[var(--gray-text-color)]">
+                  Profesores Expertos
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Wave -->
+  <div class="absolute bottom-0 left-0 right-0 rotate-180">
+    <svg class="w-full h-24" viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#ffffff"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-white" id="s04yzwk">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <div class="inline-block bg-[var(--primary-color)] bg-opacity-10 px-4 py-2 rounded-full text-sm font-semibold text-[var(--primary-color)] mb-4">
+        <i class="fas fa-star mr-2"></i>Profesores Expertos en Cada Área
+      </div>
+      <h2 class="text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] font-[var(--font-family-heading)] mb-4">
+        Encuentra tu Profesor
+        <span class="text-[var(--primary-color)]">Perfecto</span>
+      </h2>
+      <p class="text-lg text-[var(--gray-text-color)] max-w-2xl mx-auto">
+        Conecta con profesores cualificados con grado o máster en sus
+        respectivos campos de especialización
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      <!-- Mathematics -->
+      <div class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 border border-[var(--light-border-color)]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative p-8">
+          <div class="bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] w-20 h-20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
+            <i class="fas fa-calculator text-white text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--dark-text-color)] group-hover:text-white mb-3 transition-colors duration-300">
+            Matemáticas
+          </h3>
+          <p class="text-[var(--gray-text-color)] group-hover:text-white group-hover:text-opacity-90 text-sm mb-6 transition-colors duration-300">
+            Álgebra, cálculo, geometría y estadística
+          </p>
+
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex -space-x-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                A
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent2-color)] to-[var(--accent4-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                M
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                L
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[var(--dark-text-color)] border-2 border-white flex items-center justify-center text-white text-xs font-bold shadow-lg">
+                +42
+              </div>
+            </div>
+          </div>
+
+          <a href="/asignaturas?materia=matematicas" class="flex items-center justify-center gap-2 bg-[var(--primary-color)] group-hover:bg-white text-white group-hover:text-[var(--primary-color)] py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-md hover:shadow-lg">
+            <span>Explorar</span>
+            <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+        <div class="absolute top-4 right-4 bg-white bg-opacity-90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-[var(--primary-color)]">
+          45+ Profesores
+        </div>
+      </div>
+
+      <!-- English -->
+      <div class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 border border-[var(--light-border-color)]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative p-8">
+          <div class="bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] w-20 h-20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
+            <i class="fas fa-language text-white text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--dark-text-color)] group-hover:text-white mb-3 transition-colors duration-300">
+            Inglés
+          </h3>
+          <p class="text-[var(--gray-text-color)] group-hover:text-white group-hover:text-opacity-90 text-sm mb-6 transition-colors duration-300">
+            Conversación, gramática y certificaciones
+          </p>
+
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex -space-x-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                S
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent4-color)] to-[var(--accent2-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                J
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                P
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[var(--dark-text-color)] border-2 border-white flex items-center justify-center text-white text-xs font-bold shadow-lg">
+                +35
+              </div>
+            </div>
+          </div>
+
+          <a href="/asignaturas?materia=ingles" class="flex items-center justify-center gap-2 bg-[var(--accent-color)] group-hover:bg-white text-white group-hover:text-[var(--accent-color)] py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-md hover:shadow-lg">
+            <span>Explorar</span>
+            <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+        <div class="absolute top-4 right-4 bg-white bg-opacity-90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-[var(--accent-color)]">
+          38+ Profesores
+        </div>
+      </div>
+
+      <!-- Physics -->
+      <div class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 border border-[var(--light-border-color)]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent2-color)] to-[var(--accent4-color)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative p-8">
+          <div class="bg-gradient-to-br from-[var(--accent2-color)] to-[var(--accent4-color)] w-20 h-20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
+            <i class="fas fa-atom text-white text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--dark-text-color)] group-hover:text-white mb-3 transition-colors duration-300">
+            Física
+          </h3>
+          <p class="text-[var(--gray-text-color)] group-hover:text-white group-hover:text-opacity-90 text-sm mb-6 transition-colors duration-300">
+            Mecánica, termodinámica y óptica
+          </p>
+
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex -space-x-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                D
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent3-color)] to-[var(--primary-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                R
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent-color)] to-[var(--dark-background-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                C
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[var(--dark-text-color)] border-2 border-white flex items-center justify-center text-white text-xs font-bold shadow-lg">
+                +29
+              </div>
+            </div>
+          </div>
+
+          <a href="/asignaturas?materia=fisica" class="flex items-center justify-center gap-2 bg-[var(--accent2-color)] group-hover:bg-white text-white group-hover:text-[var(--accent2-color)] py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-md hover:shadow-lg">
+            <span>Explorar</span>
+            <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+        <div class="absolute top-4 right-4 bg-white bg-opacity-90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-[var(--accent2-color)]">
+          32+ Profesores
+        </div>
+      </div>
+
+      <!-- Programming -->
+      <div class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 border border-[var(--light-border-color)]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative p-8">
+          <div class="bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] w-20 h-20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
+            <i class="fas fa-code text-white text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--dark-text-color)] group-hover:text-white mb-3 transition-colors duration-300">
+            Programación
+          </h3>
+          <p class="text-[var(--gray-text-color)] group-hover:text-white group-hover:text-opacity-90 text-sm mb-6 transition-colors duration-300">
+            Python, Java y desarrollo web
+          </p>
+
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex -space-x-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                T
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent4-color)] to-[var(--accent2-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                K
+              </div>
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] border-2 border-white flex items-center justify-center text-white text-sm font-bold shadow-lg">
+                N
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[var(--dark-text-color)] border-2 border-white flex items-center justify-center text-white text-xs font-bold shadow-lg">
+                +25
+              </div>
+            </div>
+          </div>
+
+          <a href="/asignaturas?materia=programacion" class="flex items-center justify-center gap-2 bg-[var(--accent3-color)] group-hover:bg-white text-white group-hover:text-[var(--accent3-color)] py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-md hover:shadow-lg">
+            <span>Explorar</span>
+            <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+        <div class="absolute top-4 right-4 bg-white bg-opacity-90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-[var(--accent3-color)]">
+          28+ Profesores
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional subjects row -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+      <a href="/asignaturas?materia=quimica" class="group flex items-center gap-4 bg-gradient-to-r from-[var(--light-background-color)] to-white p-4 rounded-xl hover:shadow-lg transition-all duration-300 border border-[var(--light-border-color)] hover:border-[var(--primary-color)]">
+        <div class="bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+          <i class="fas fa-flask text-white text-xl"></i>
+        </div>
+        <div class="flex-1">
+          <div class="font-bold text-[var(--dark-text-color)] group-hover:text-[var(--primary-color)] transition-colors">
+            Química
+          </div>
+          <div class="text-xs text-[var(--gray-text-color)]">
+            30+ profesores
+          </div>
+        </div>
+        <i class="fas fa-arrow-right text-[var(--gray-text-color)] group-hover:text-[var(--primary-color)] transition-colors"></i>
+      </a>
+
+      <a href="/asignaturas?materia=lengua" class="group flex items-center gap-4 bg-gradient-to-r from-[var(--light-background-color)] to-white p-4 rounded-xl hover:shadow-lg transition-all duration-300 border border-[var(--light-border-color)] hover:border-[var(--primary-color)]">
+        <div class="bg-gradient-to-br from-[var(--accent4-color)] to-[var(--accent2-color)] w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+          <i class="fas fa-book text-white text-xl"></i>
+        </div>
+        <div class="flex-1">
+          <div class="font-bold text-[var(--dark-text-color)] group-hover:text-[var(--primary-color)] transition-colors">
+            Lengua
+          </div>
+          <div class="text-xs text-[var(--gray-text-color)]">
+            25+ profesores
+          </div>
+        </div>
+        <i class="fas fa-arrow-right text-[var(--gray-text-color)] group-hover:text-[var(--primary-color)] transition-colors"></i>
+      </a>
+
+      <a href="/asignaturas?materia=dibujo-tecnico" class="group flex items-center gap-4 bg-gradient-to-r from-[var(--light-background-color)] to-white p-4 rounded-xl hover:shadow-lg transition-all duration-300 border border-[var(--light-border-color)] hover:border-[var(--primary-color)]">
+        <div class="bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+          <i class="fas fa-drafting-compass text-white text-xl"></i>
+        </div>
+        <div class="flex-1">
+          <div class="font-bold text-[var(--dark-text-color)] group-hover:text-[var(--primary-color)] transition-colors">
+            Dibujo Técnico
+          </div>
+          <div class="text-xs text-[var(--gray-text-color)]">
+            18+ profesores
+          </div>
+        </div>
+        <i class="fas fa-arrow-right text-[var(--gray-text-color)] group-hover:text-[var(--primary-color)] transition-colors"></i>
+      </a>
+
+      <a href="/asignaturas" class="group flex items-center gap-4 bg-gradient-to-r from-[var(--primary-color)] to-[var(--dark-background-color)] p-4 rounded-xl hover:shadow-lg transition-all duration-300 text-white">
+        <div class="bg-white bg-opacity-20 w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+          <i class="fas fa-th text-white text-xl"></i>
+        </div>
+        <div class="flex-1">
+          <div class="font-bold">Ver Todas</div>
+          <div class="text-xs text-white text-opacity-75">200+ profesores</div>
+        </div>
+        <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+      </a>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center bg-gradient-to-r from-[var(--light-background-color)] to-[var(--medium-background-color)] rounded-2xl p-12 shadow-lg">
+      <h3 class="text-3xl font-bold text-[var(--dark-text-color)] mb-4">
+        ¿No encuentras tu asignatura?
+      </h3>
+      <p class="text-[var(--gray-text-color)] mb-6 max-w-2xl mx-auto">
+        Tenemos profesores especializados en más de 50 materias diferentes.
+        Contacta con nosotros y encontraremos el profesor perfecto para ti.
+      </p>
+      <a href="/contacto" class="inline-flex items-center gap-3 bg-[var(--primary-color)] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[var(--primary-button-hover-bg-color)] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+        Contáctanos Ahora
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-gradient-to-br from-[var(--light-background-color)] to-white relative overflow-hidden" id="s1bceh8">
+  <!-- Decorative Elements -->
+  <div class="absolute top-0 right-0 w-96 h-96 bg-[var(--accent-color)] rounded-full opacity-5 blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-[var(--primary-color)] rounded-full opacity-5 blur-3xl"></div>
+
+  <div class="container mx-auto px-4">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Image Side -->
+      <div class="relative order-2 lg:order-1">
+        <div class="relative">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/ef428f63-0d85-4c90-7dde-5ba08e2f8b00/publicContain" alt="Side view portrait of smiling female teacher talking to video chat during online lesson with student and gesturing" data-media="{&quot;id&quot;:&quot;2174840048&quot;,&quot;src&quot;:&quot;iStock&quot;,&quot;type&quot;:&quot;image&quot;}" class="rounded-2xl shadow-2xl w-full">
+
+          <!-- Floating Badge -->
+          <div class="absolute -top-6 -right-6 bg-[var(--accent-color)] text-white p-6 rounded-2xl shadow-xl transform rotate-6 hover:rotate-0 transition-transform">
+            <div class="text-center">
+              <div class="text-3xl font-bold">98%</div>
+              <div class="text-sm">Tasa de Éxito</div>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl flex items-center gap-4">
+            <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+              <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/836c5fb3-d6a1-4f5b-f9b7-17e509b1c800/publicContain" alt="Working and talking on the computer with video calling" data-media="{&quot;id&quot;:&quot;2217497299&quot;,&quot;src&quot;:&quot;iStock&quot;,&quot;type&quot;:&quot;image&quot;}" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-[var(--dark-text-color)]">
+                100%
+              </div>
+              <div class="text-sm text-[var(--gray-text-color)]">
+                Clases Online
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div class="relative z-10 order-1 lg:order-2">
+        <div class="inline-block bg-[var(--primary-color)] bg-opacity-10 px-4 py-2 rounded-full text-sm font-semibold text-[var(--primary-color)] mb-6">
+          <i class="fas fa-graduation-cap mr-2"></i>Encuentra tu Profesor Ideal
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] font-[var(--font-family-heading)] mb-6 leading-tight">
+          Te Conectamos con Profesores
+          <span class="text-[var(--primary-color)]">Cualificados</span>
+        </h2>
+
+        <p class="text-lg text-[var(--gray-text-color)] mb-8 leading-relaxed">
+          Todos nuestros profesores cuentan con grado o máster en sus
+          respectivos campos de especialización. Recibe clases personalizadas
+          adaptadas a tu nivel y objetivos.
+        </p>
+
+        <!-- Features List -->
+        <div class="space-y-4 mb-8">
+          <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+            <div class="bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] p-3 rounded-lg flex-shrink-0 w-14 h-14 flex items-center justify-center">
+              <i class="fas fa-user-graduate text-white text-2xl"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold text-[var(--dark-text-color)] mb-1">
+                Profesores Verificados
+              </h4>
+              <p class="text-sm text-[var(--gray-text-color)]">
+                Todos con titulación universitaria y experiencia docente
+                comprobada
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+            <div class="bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] p-3 rounded-lg flex-shrink-0 w-14 h-14 flex items-center justify-center">
+              <i class="fas fa-clock text-white text-2xl"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold text-[var(--dark-text-color)] mb-1">
+                Horarios Flexibles
+              </h4>
+              <p class="text-sm text-[var(--gray-text-color)]">
+                Clases adaptadas a tu disponibilidad, 7 días a la semana
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+            <div class="bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] p-3 rounded-lg flex-shrink-0 w-14 h-14 flex items-center justify-center">
+              <i class="fas fa-chart-line text-white text-2xl"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold text-[var(--dark-text-color)] mb-1">
+                Seguimiento Personalizado
+              </h4>
+              <p class="text-sm text-[var(--gray-text-color)]">
+                Monitoreo continuo de tu progreso y objetivos académicos
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <a href="/contacto" class="inline-flex items-center gap-3 bg-[var(--primary-color)] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[var(--primary-button-hover-bg-color)] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+          Solicita tu Profesor Ahora
+          <i class="fas fa-arrow-right"></i>
+        </a>
+
+        <p class="text-sm text-[var(--gray-text-color)] mt-4">
+          <i class="fas fa-check-circle text-[var(--accent-color)] mr-1"></i>
+          Primera clase de prueba gratuita
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-gradient-to-r from-[var(--dark-background-color)] to-[var(--primary-color)] text-white relative overflow-hidden" id="sjlppow">
+  <!-- Background Pattern -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-10 left-10 w-20 h-20 border-4 border-white rounded-full"></div>
+    <div class="absolute top-40 right-20 w-32 h-32 border-4 border-white rounded-full"></div>
+    <div class="absolute bottom-20 left-1/4 w-16 h-16 border-4 border-white rounded-full"></div>
+    <div class="absolute bottom-40 right-1/3 w-24 h-24 border-4 border-white rounded-full"></div>
+  </div>
+
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl lg:text-5xl font-bold font-[var(--font-family-heading)] mb-4">
+        Resultados que
+        <span class="text-[var(--accent3-color)]">Hablan por Sí Mismos</span>
+      </h2>
+      <p class="text-lg text-white text-opacity-90 max-w-2xl mx-auto">
+        Miles de estudiantes han alcanzado sus objetivos académicos con nosotros
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Stat 1 -->
+      <div class="text-center transform hover:scale-110 transition-transform duration-300">
+        <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 shadow-xl border border-white border-opacity-20">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] rounded-full mb-4 shadow-lg">
+            <i class="fas fa-clock text-white text-3xl"></i>
+          </div>
+          <div class="text-5xl font-bold mb-2 font-[var(--font-family-heading)]">
+            40.000+
+          </div>
+          <div class="text-lg font-semibold mb-1">Horas de Clase</div>
+          <div class="text-sm text-white text-opacity-75">
+            Impartidas con éxito
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="text-center transform hover:scale-110 transition-transform duration-300">
+        <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 shadow-xl border border-white border-opacity-20">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] rounded-full mb-4 shadow-lg">
+            <i class="fas fa-trophy text-white text-3xl"></i>
+          </div>
+          <div class="text-5xl font-bold mb-2 font-[var(--font-family-heading)]">
+            93,4%
+          </div>
+          <div class="text-lg font-semibold mb-1">Tasa de Aprobados</div>
+          <div class="text-sm text-white text-opacity-75">
+            De nuestros alumnos
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="text-center transform hover:scale-110 transition-transform duration-300">
+        <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 shadow-xl border border-white border-opacity-20">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[var(--accent4-color)] to-[var(--accent2-color)] rounded-full mb-4 shadow-lg">
+            <i class="fas fa-user-graduate text-white text-3xl"></i>
+          </div>
+          <div class="text-5xl font-bold mb-2 font-[var(--font-family-heading)]">
+            100+
+          </div>
+          <div class="text-lg font-semibold mb-1">Alumnos Activos</div>
+          <div class="text-sm text-white text-opacity-75">
+            Confiando en nosotros
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat 4 -->
+      <div class="text-center transform hover:scale-110 transition-transform duration-300">
+        <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 shadow-xl border border-white border-opacity-20">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[var(--primary-color)] to-[var(--dark-background-color)] rounded-full mb-4 shadow-lg">
+            <i class="fas fa-chalkboard-teacher text-white text-3xl"></i>
+          </div>
+          <div class="text-5xl font-bold mb-2 font-[var(--font-family-heading)]">
+            30+
+          </div>
+          <div class="text-lg font-semibold mb-1">Profesores Expertos</div>
+          <div class="text-sm text-white text-opacity-75">
+            Titulados y verificados
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="text-center mt-16">
+      <p class="text-xl mb-6">
+        ¿Listo para formar parte de esta comunidad de éxito?
+      </p>
+      <a href="/contacto" class="inline-flex items-center gap-3 bg-white text-[var(--primary-color)] px-8 py-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+        Empieza Ahora Gratis
+        <i class="fas fa-rocket"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-white" id="sz4bu39">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <div class="inline-block bg-[var(--primary-color)] bg-opacity-10 px-4 py-2 rounded-full text-sm font-semibold text-[var(--primary-color)] mb-4">
+        <i class="fas fa-route mr-2"></i>Proceso Simple y Rápido
+      </div>
+      <h2 class="text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] font-[var(--font-family-heading)] mb-6">
+        ¿Cómo <span class="text-[var(--primary-color)]">Funciona</span>?
+      </h2>
+      <p class="text-lg text-[var(--gray-text-color)] max-w-3xl mx-auto mb-8">
+        Sin compromiso, sin permanencia, sin pagos por adelantado. Todos los
+        cursos: Primaria, ESO, Bachillerato, Selectividad, Ciclo Superior y
+        Universidad
+      </p>
+    </div>
+
+    <!-- Video Introduction -->
+    <div class="max-w-4xl mx-auto mb-16">
+      <div class="relative rounded-2xl overflow-hidden shadow-2xl bg-gradient-to-br from-[var(--dark-background-color)] to-[var(--primary-color)] aspect-video">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-center text-white">
+            <div class="inline-flex items-center justify-center w-24 h-24 bg-white bg-opacity-20 backdrop-blur-sm rounded-full mb-4 hover:scale-110 transition-transform cursor-pointer">
+              <i class="fas fa-play text-4xl"></i>
+            </div>
+            <p class="text-xl font-semibold">Video Introductorio</p>
+            <p class="text-sm text-white text-opacity-75">
+              Descubre cómo MasterProf te ayuda a alcanzar tus metas
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline Process -->
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-4 gap-8 relative">
+        <!-- Connecting Line (Desktop) -->
+        <div class="hidden lg:block absolute top-24 left-0 right-0 h-1 bg-gradient-to-r from-[var(--primary-color)] via-[var(--accent-color)] to-[var(--accent3-color)] mx-16"></div>
+
+        <!-- Step 1 -->
+        <div class="relative text-center group">
+          <div class="relative inline-block mb-6">
+            <div class="w-32 h-32 bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] rounded-full flex items-center justify-center shadow-xl transform group-hover:scale-110 transition-all duration-300 mx-auto relative z-10">
+              <i class="fas fa-comments text-white text-4xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 bg-[var(--accent3-color)] rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              1
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[var(--dark-text-color)] mb-3">
+            Cuéntanos qué Necesitas
+          </h3>
+          <p class="text-[var(--gray-text-color)]">
+            Dinos tu asignatura, nivel y objetivos. Es rápido y sin compromiso
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative text-center group">
+          <div class="relative inline-block mb-6">
+            <div class="w-32 h-32 bg-gradient-to-br from-[var(--accent-color)] to-[var(--primary-color)] rounded-full flex items-center justify-center shadow-xl transform group-hover:scale-110 transition-all duration-300 mx-auto relative z-10">
+              <i class="fas fa-search text-white text-4xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 bg-[var(--accent3-color)] rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              2
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[var(--dark-text-color)] mb-3">
+            Estudiamos tu Caso
+          </h3>
+          <p class="text-[var(--gray-text-color)]">
+            Analizamos tus necesidades para encontrar el profesor perfecto para
+            ti
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative text-center group">
+          <div class="relative inline-block mb-6">
+            <div class="w-32 h-32 bg-gradient-to-br from-[var(--accent3-color)] to-[var(--accent2-color)] rounded-full flex items-center justify-center shadow-xl transform group-hover:scale-110 transition-all duration-300 mx-auto relative z-10">
+              <i class="fas fa-user-check text-white text-4xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 bg-[var(--accent3-color)] rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              3
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[var(--dark-text-color)] mb-3">
+            Te Asignamos el Mejor Profesor
+          </h3>
+          <p class="text-[var(--gray-text-color)]">
+            Seleccionamos al docente más cualificado según tu perfil y metas
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative text-center group">
+          <div class="relative inline-block mb-6">
+            <div class="w-32 h-32 bg-gradient-to-br from-[var(--accent2-color)] to-[var(--accent4-color)] rounded-full flex items-center justify-center shadow-xl transform group-hover:scale-110 transition-all duration-300 mx-auto relative z-10">
+              <i class="fas fa-rocket text-white text-4xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 bg-[var(--accent3-color)] rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              4
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[var(--dark-text-color)] mb-3">
+            Comienzan las Clases Online
+          </h3>
+          <p class="text-[var(--gray-text-color)]">
+            Empieza a aprender desde casa con horarios flexibles y seguimiento
+            continuo
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Banner -->
+    <div class="mt-16 bg-gradient-to-r from-[var(--light-background-color)] to-[var(--medium-background-color)] rounded-2xl p-8 shadow-lg">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div>
+          <i class="fas fa-handshake text-[var(--primary-color)] text-3xl mb-3"></i>
+          <div class="font-semibold text-[var(--dark-text-color)]">
+            Sin Compromiso
+          </div>
+        </div>
+        <div>
+          <i class="fas fa-calendar-times text-[var(--primary-color)] text-3xl mb-3"></i>
+          <div class="font-semibold text-[var(--dark-text-color)]">
+            Sin Permanencia
+          </div>
+        </div>
+        <div>
+          <i class="fas fa-money-bill-wave text-[var(--primary-color)] text-3xl mb-3"></i>
+          <div class="font-semibold text-[var(--dark-text-color)]">
+            Sin Pagos Adelantados
+          </div>
+        </div>
+        <div>
+          <i class="fas fa-infinity text-[var(--primary-color)] text-3xl mb-3"></i>
+          <div class="font-semibold text-[var(--dark-text-color)]">
+            Todos los Cursos
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-12">
+      <a href="/contacto" class="inline-flex items-center gap-3 bg-[var(--primary-color)] text-white px-10 py-5 rounded-xl font-semibold text-lg hover:bg-[var(--primary-button-hover-bg-color)] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+        Comienza tu Primera Clase Gratis
+        <i class="fas fa-arrow-right"></i>
+      </a>
+      <p class="text-sm text-[var(--gray-text-color)] mt-4">
+        <i class="fas fa-shield-alt text-[var(--accent-color)] mr-1"></i>
+        100% seguro • Sin tarjeta de crédito necesaria
+      </p>
+    </div>
+  </div>
+</section>
+</div><div><footer id="global-footer" class="code-section bg-[var(--dark-text-color)] text-white pt-16 pb-8">
+  <div class="container mx-auto px-4">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <!-- Company Info -->
+      <div>
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/e41be2b0-c30c-4554-be75-0001f8132e00/publicContain" alt="MasterProf Logo" class="h-20 mb-4" data-logo="">
+        <p class="text-gray-400 mb-6 text-sm">
+          Plataforma líder de clases particulares online. Conectamos estudiantes
+          con profesores cualificados para alcanzar el éxito académico.
+        </p>
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 bg-[var(--primary-color)] rounded-full flex items-center justify-center hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-[var(--primary-color)] rounded-full flex items-center justify-center hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-[var(--primary-color)] rounded-full flex items-center justify-center hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-[var(--primary-color)] rounded-full flex items-center justify-center hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-bold mb-6 font-[var(--font-family-heading)]">
+          Enlaces Rápidos
+        </h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-chevron-right text-xs mr-2"></i>Inicio
+            </a>
+          </li>
+          <li>
+            <a href="/nosotros" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-chevron-right text-xs mr-2"></i>Nosotros
+            </a>
+          </li>
+          <li>
+            <a href="/precios" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-chevron-right text-xs mr-2"></i>Precios
+            </a>
+          </li>
+          <li>
+            <a href="/ser-profesor" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-chevron-right text-xs mr-2"></i>Ser Profesor
+            </a>
+          </li>
+          <li>
+            <a href="/blog" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-chevron-right text-xs mr-2"></i>Blog
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Popular Subjects -->
+      <div>
+        <h3 class="text-xl font-bold mb-6 font-[var(--font-family-heading)]">
+          Asignaturas Populares
+        </h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/asignaturas?materia=matematicas" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-calculator text-[var(--primary-color)] text-xs mr-2"></i>Matemáticas
+            </a>
+          </li>
+          <li>
+            <a href="/asignaturas?materia=ingles" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-language text-[var(--primary-color)] text-xs mr-2"></i>Inglés
+            </a>
+          </li>
+          <li>
+            <a href="/asignaturas?materia=fisica" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-atom text-[var(--primary-color)] text-xs mr-2"></i>Física
+            </a>
+          </li>
+          <li>
+            <a href="/asignaturas?materia=quimica" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-flask text-[var(--primary-color)] text-xs mr-2"></i>Química
+            </a>
+          </li>
+          <li>
+            <a href="/asignaturas?materia=programacion" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors flex items-center">
+              <i class="fas fa-code text-[var(--primary-color)] text-xs mr-2"></i>Programación
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-xl font-bold mb-6 font-[var(--font-family-heading)]">
+          Contacto
+        </h3>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3">
+            <i class="fas fa-envelope text-[var(--primary-color)] mt-1"></i>
+            <div>
+              <div class="text-sm text-gray-400">Email</div>
+              <a href="mailto:info@masterprof.es" class="hover:text-[var(--accent-color)] transition-colors">info@masterprof.es</a>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <i class="fas fa-phone text-[var(--primary-color)] mt-1"></i>
+            <div>
+              <div class="text-sm text-gray-400">Teléfono</div>
+              <a href="tel:+34900000000" class="hover:text-[var(--accent-color)] transition-colors">+34 900 000 000</a>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <i class="fas fa-clock text-[var(--primary-color)] mt-1"></i>
+            <div>
+              <div class="text-sm text-gray-400">Horario</div>
+              <div class="text-sm">Lunes - Domingo</div>
+              <div class="text-sm">8:00 - 22:00</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-700 pt-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-gray-400 text-sm text-center md:text-left">
+          © 2026 MasterProf. Todos los derechos reservados.
+        </p>
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="/recursos" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors">Recursos</a>
+          <a href="#" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors">Política de Privacidad</a>
+          <a href="#" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors">Términos y Condiciones</a>
+          <a href="/contacto" class="text-gray-400 hover:text-[var(--accent-color)] transition-colors">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</div></div><script src="/embed/main.umd.js"></script>
+      </div>
+    </div>
+  </body></html>" style="width: 100%; height: 100%; top: 0px;">
